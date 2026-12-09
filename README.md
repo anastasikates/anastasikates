@@ -21,6 +21,7 @@ Fourth-year Business & Economics student at HSE University with international ex
 | [Time Series Econometrics](https://github.com/anastasikates/time-series-econometrics) | R · Econometrics · Forecasting | ARIMA, ARDL, stationarity tests and forecast evaluation; AI-assisted portfolio adaptation, with a Python reference check |
 | [Milk Production Optimisation](https://github.com/anastasikates/my_study_projects) | Excel · Business optimisation | Production planning, spreadsheet optimisation model and accompanying report |
 | [FMCG Inventory Analytics](https://github.com/anastasikates/inventory-analytics) | Python · Operational analytics | Academic team project on ABC–XYZ analysis and K-means clustering; public code is an AI-assisted synthetic demonstration, not original company data |
+| [SQL Data Analysis](https://github.com/anastasikates/sql-data-analysis) | PostgreSQL · Business analytics | Veterinary clinic operations; joins, correlated subqueries, date analysis and revenue KPIs; course-data aggregate cross-check and a public synthetic fixture |
 
 ## Additional work
 
